@@ -1,0 +1,28 @@
+aid: requiply-com
+name: Requiply
+description: 'Requiply is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/requiply-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-10'
+modified: '2026-12-10'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://requiply.com
+- type: Documentation
+  url: https://requiply.com/docs/en/developers
+x-submission-notes: Rental management platform (Lviv); public REST API https://api.requiply.com/api/public/v1
+  with API keys
+x-submission-probe: docs 200, API base 404 JSON
